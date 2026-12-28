@@ -1,10 +1,37 @@
 {
   "name": "@zorynto/kiten-client",
   "version": "0.1.0",
-  "description": "日本の住所を分解・検証・座標化する Zorynto Kiten API 向け公式 TypeScript クライアント",
+  "description": "Official TypeScript client for Zorynto Kiten API — Japanese address parser, ABR normalizer, geocoder, and dual-fingerprint deduplication (日本の住所分解・正規化・座標化・名寄せAPI)",
+  "keywords": [
+    "japan",
+    "japanese",
+    "address",
+    "address-parser",
+    "address-normalization",
+    "geocoding",
+    "geocoder",
+    "postal-code",
+    "jusho",
+    "abr",
+    "ken-all",
+    "deduplication",
+    "kintone",
+    "shopify",
+    "typescript",
+    "住所",
+    "住所正規化",
+    "住所分割",
+    "ジオコーディング",
+    "郵便番号",
+    "名寄せ",
+    "ヤマトB2"
+  ],
   "license": "MIT",
   "author": "Zorynto",
   "homepage": "https://zorynto.com/docs/api/parse",
+  "bugs": {
+    "url": "https://github.com/zorynto/kiten-client/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/zorynto/kiten-client.git"
